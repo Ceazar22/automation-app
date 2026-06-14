@@ -1,0 +1,275 @@
+{
+  "brandName": "adorbcustomtees",
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSeconds": 55.916553,
+  "heygenVisualDurationSeconds": 11.5,
+  "heygenVisualRatio": 0.20566360734003042,
+  "website": "https://adorbcustomtees.com/",
+  "colors": [
+    "#ffffff",
+    "#000000",
+    "#f5c842",
+    "#1a1a2e"
+  ],
+  "finalCta": "Go to adorbcustomtees.com and get your ad made today.",
+  "concept": "A two-spokesperson UGC-style commercial showing how busy founders and brand owners can skip the production headache and get polished, scroll-stopping video ads made for them. The video moves from a relatable hook about struggling with video content, into cinematic visuals of the service in action, a benefit explanation, proof of results, and a confident final CTA.",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "sceneNumber": 1,
+      "sceneType": "model",
+      "startTimeSeconds": 0,
+      "endTimeSeconds": 9.962902,
+      "finalDurationSeconds": 9.962902,
+      "plannedDurationSeconds": 7,
+      "heygenVisualDurationSeconds": 4,
+      "spokenScript": "You have a brand. You have a product. But every time you try to make a video ad, it either looks cheap, takes forever, or just does not convert. Sound familiar?",
+      "overlayText": "Your Ads Should Be Converting",
+      "visualDescription": "modelA speaks directly to camera with natural confidence. Close-up to medium close-up framing. Clean, softly lit background, slightly blurred. Shallow depth of field. Natural hand gestures on the word 'brand' and 'video ad'. Expression shifts from relatable frustration to knowing smile at 'Sound familiar?' Hook must land in first 3 seconds.",
+      "cameraDirection": "Start on a tight close-up of modelA face, slowly pull back to medium close-up over 4 seconds. Slight handheld drift for organic UGC feel. Soft front key light, subtle warm fill.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613145847-ex6ur1/audio/scene-1.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613145847-ex6ur1/audio/scene-1.mp3",
+        "durationSeconds": 8.962902
+      },
+      "heygen": {
+        "videoUrl": "/generated/project-20260613145847-ex6ur1/videos/scene-1.remotion.mp4",
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613145847-ex6ur1/videos/scene-1.mp4",
+        "durationSeconds": 8.94
+      },
+      "broll": {
+        "type": "placeholder",
+        "url": "",
+        "durationSeconds": 5.962902,
+        "elements": [
+          "brand card",
+          "benefit visual",
+          "motion background"
+        ],
+        "motionDirection": "slow pull-back with subtle handheld drift",
+        "assetNeeded": "HeyGen avatar clip for modelA"
+      },
+      "overlay": {
+        "text": "Your Ads Should Be Converting",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 9.712902,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "quick cut",
+        "durationSeconds": 0.25
+      }
+    },
+    {
+      "sceneId": "scene-2",
+      "sceneNumber": 2,
+      "sceneType": "visual",
+      "startTimeSeconds": 9.962902,
+      "endTimeSeconds": 18.962902,
+      "finalDurationSeconds": 9,
+      "plannedDurationSeconds": 9,
+      "heygenVisualDurationSeconds": 0,
+      "spokenScript": "",
+      "overlayText": "Done-For-You Video Ads",
+      "visualDescription": "the service workflow. Open on a close-up of a laptop screen displaying a polished video ad being edited in a timeline. Cut to a phone screen a completed vertical video ad playing. Cut to a brand mood board or script document being reviewed. Cut to a website mockup of adorbcustomtees.com scrolling on screen. Cut to a close-up of a cursor clicking 'Get Started' or a similar CTA button on the website. Each cut is 1.5 to 2 seconds. Smooth camera movement on each shot. Bold short overlay text fades in at the midpoint of the scene. No spokesperson on screen.",
+      "cameraDirection": "Shot 1: slow push-in on laptop screen. Shot 2: slow tilt up on phone vertical video. Shot 3: gentle pan across mood board or script. Shot 4: smooth scroll animation of website mockup. Shot 5: tight close-up push-in on CTA button click. All shots cinematic, clean, modern.",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "needsBroll": true,
+      "audio": {
+        "localPath": "",
+        "publicUrl": "",
+        "durationSeconds": 0
+      },
+      "heygen": {
+        "videoUrl": "",
+        "localPath": "",
+        "durationSeconds": 0
+      },
+      "broll": {
+        "type": "website",
+        "url": "",
+        "durationSeconds": 9,
+        "elements": [
+          "laptop screen with video editing timeline",
+          "phone showing vertical video ad preview",
+          "brand script or mood board document",
+          "adorbcustomtees.com website scroll mockup",
+          "CTA button close-up click animation"
+        ],
+        "motionDirection": "slow push-ins, gentle pans, smooth scroll animations, quick clean cuts every 1.5 to 2 seconds",
+        "assetNeeded": "website screenshot of adorbcustomtees.com, product/service mockup visuals, video editing UI screenshot"
+      },
+      "overlay": {
+        "text": "Done-For-You Video Ads",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 8.75,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "smooth cut with subtle motion blur",
+        "durationSeconds": 0.25
+      }
+    },
+    {
+      "sceneId": "scene-3",
+      "sceneNumber": 3,
+      "sceneType": "model",
+      "startTimeSeconds": 18.962902,
+      "endTimeSeconds": 34.916553,
+      "finalDurationSeconds": 15.953651,
+      "plannedDurationSeconds": 9,
+      "heygenVisualDurationSeconds": 4,
+      "spokenScript": "What they do is simple. You share your idea, your product, or even just a voice note. Their team handles the script, the visuals, the editing, everything. And what you get back is a ready-to-run video ad that actually stops the scroll.",
+      "overlayText": "Share Idea. Get a Scroll-Stopping Ad",
+      "visualDescription": "modelB speaks to camera in a relaxed, natural medium shot. Slightly different background from modelA for visual variety. Warm side lighting. Natural hand gestures on 'script,' 'visuals,' and 'editing.' Confident but conversational delivery, like a trusted friend recommending a service. Expression is enthusiastic and genuine. Slight lean forward on 'stops the scroll' for emphasis.",
+      "cameraDirection": "Medium shot of modelB, slight over-the-shoulder angle for depth. Slow subtle zoom-in over the duration of the clip. Soft warm key light from the left. Shallow depth of field. Occasional natural micro-movement to feel human and unscripted.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613145847-ex6ur1/audio/scene-3.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613145847-ex6ur1/audio/scene-3.mp3",
+        "durationSeconds": 14.953651
+      },
+      "heygen": {
+        "videoUrl": "/generated/project-20260613145847-ex6ur1/videos/scene-3.remotion.mp4",
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613145847-ex6ur1/videos/scene-3.mp4",
+        "durationSeconds": 14.935
+      },
+      "broll": {
+        "type": "placeholder",
+        "url": "",
+        "durationSeconds": 11.953651,
+        "elements": [
+          "brand card",
+          "benefit visual",
+          "motion background"
+        ],
+        "motionDirection": "slow subtle zoom-in with natural handheld micro-movement",
+        "assetNeeded": "HeyGen avatar clip for modelB"
+      },
+      "overlay": {
+        "text": "Share Idea. Get a Scroll-Stopping Ad",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 15.703651,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "quick cut",
+        "durationSeconds": 0.25
+      }
+    },
+    {
+      "sceneId": "scene-4",
+      "sceneNumber": 4,
+      "sceneType": "proof",
+      "startTimeSeconds": 34.916553,
+      "endTimeSeconds": 45.916553,
+      "finalDurationSeconds": 11,
+      "plannedDurationSeconds": 11,
+      "heygenVisualDurationSeconds": 0,
+      "spokenScript": "",
+      "overlayText": "Fast Turnaround. Pro Quality. Real Results",
+      "visualDescription": "Polished proof and feature sequence. Open on an animated feature card 'Fast Turnaround' with a clock icon and a short supporting line. Cut to a second feature card 'Pro-Level Editing' with a play button icon. Cut to a third card 'Built to Convert' with a graph or upward arrow icon. Then cut to a before-and-after split a raw unedited clip on the left versus a polished final ad on the right. End on a brief lifestyle shot of a founder or brand owner looking satisfied at their phone or laptop screen a completed ad. Each card animates in cleanly with a fade or slide. Short bold text on each card. No spokesperson on screen.",
+      "cameraDirection": "Feature cards: static with clean animation entrance. Before-after split: static side-by-side with subtle reveal wipe. Lifestyle shot: slow push-in on founder looking at screen, warm lighting, shallow depth of field. All transitions are clean cuts or subtle fades.",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "needsBroll": true,
+      "audio": {
+        "localPath": "",
+        "publicUrl": "",
+        "durationSeconds": 0
+      },
+      "heygen": {
+        "videoUrl": "",
+        "localPath": "",
+        "durationSeconds": 0
+      },
+      "broll": {
+        "type": "placeholder",
+        "url": "",
+        "durationSeconds": 11,
+        "elements": [
+          "animated feature card: Fast Turnaround with clock icon",
+          "animated feature card: Pro-Level Editing with play icon",
+          "animated feature card: Built to Convert with graph icon",
+          "before-and-after split: raw clip vs polished ad",
+          "lifestyle shot: founder reviewing completed ad on phone or laptop"
+        ],
+        "motionDirection": "clean card slide-in animations, subtle wipe for before-after, slow push-in on lifestyle shot",
+        "assetNeeded": "feature card graphics, before-and-after video clips or mockups, lifestyle photo or video of founder with device"
+      },
+      "overlay": {
+        "text": "Fast Turnaround. Pro Quality. Real Results",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 10.75,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "smooth cut with card fade-in",
+        "durationSeconds": 0.25
+      }
+    },
+    {
+      "sceneId": "scene-5",
+      "sceneNumber": 5,
+      "sceneType": "cta",
+      "startTimeSeconds": 45.916553,
+      "endTimeSeconds": 55.916553,
+      "finalDurationSeconds": 10,
+      "plannedDurationSeconds": 9,
+      "heygenVisualDurationSeconds": 3.5,
+      "spokenScript": "Stop putting off your video ads. Go to adorbcustomtees.com right now and get yours made. Your brand deserves content that actually works.",
+      "overlayText": "Get Your Ad Made Today",
+      "visualDescription": "modelA returns to camera for the final CTA. Medium close-up, direct eye contact, high energy and urgency without being aggressive. Warm confident smile. Slight forward lean on 'right now.' Natural hand point or gesture toward camera on 'your brand.' Scene ends with a clean branded end card: brand name, website URL, and CTA button text on a clean background. The end card holds for 2 to 3 seconds after modelA finishes speaking.",
+      "cameraDirection": "Medium close-up of modelA, slow push-in throughout delivery to increase urgency. Strong front key light, clean background. End card: static branded graphic with subtle fade-in animation. Website URL and CTA text centered and bold.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613145847-ex6ur1/audio/scene-5.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613145847-ex6ur1/audio/scene-5.mp3",
+        "durationSeconds": 8.405624
+      },
+      "heygen": {
+        "videoUrl": "/generated/project-20260613145847-ex6ur1/videos/scene-5.remotion.mp4",
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613145847-ex6ur1/videos/scene-5.mp4",
+        "durationSeconds": 8.4
+      },
+      "broll": {
+        "type": "placeholder",
+        "url": "",
+        "durationSeconds": 6.5,
+        "elements": [
+          "branded end card with adorbcustomtees.com URL",
+          "CTA button graphic: Get Your Ad Made Today",
+          "brand logo or wordmark"
+        ],
+        "motionDirection": "slow push-in on modelA, fade-in on branded end card",
+        "assetNeeded": "HeyGen avatar clip for modelA, branded end card graphic with logo and URL"
+      },
+      "overlay": {
+        "text": "Get Your Ad Made Today",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 9.75,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "fade to branded end card",
+        "durationSeconds": 0.25
+      }
+    }
+  ]
+}

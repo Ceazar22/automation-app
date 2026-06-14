@@ -1,0 +1,11 @@
+{
+  "prompt": "Create a polished UGC commercial for a service that helps busy founders turn raw ideas into conversion-ready video ads.",
+  "website": "https://adorbcustomtees.com/",
+  "brandName": "adorbcustomtees",
+  "durationSeconds": 45,
+  "format": "9:16",
+  "style": "UGC commercial",
+  "speakerCount": 2,
+  "useHeyGen": true,
+  "mockMode": false
+}

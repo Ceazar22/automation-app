@@ -1,0 +1,34 @@
+{
+  "name": "prompt-to-commercial",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:clean": "rm -rf .next && next dev",
+    "dev:tunnel": "node scripts/dev-with-tunnel.mjs",
+    "start:tunnel": "node scripts/start-production-tunnel.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "remotion": "remotion",
+    "render": "tsx scripts/generate-commercial.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.340",
+    "@remotion/cli": "^4.0.340",
+    "@remotion/player": "^4.0.340",
+    "@remotion/renderer": "^4.0.340",
+    "next": "^15.3.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "^4.0.340",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "zod": "^3.25.64"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.31",
+    "@types/react": "^19.1.7",
+    "@types/react-dom": "^19.1.6"
+  }
+}

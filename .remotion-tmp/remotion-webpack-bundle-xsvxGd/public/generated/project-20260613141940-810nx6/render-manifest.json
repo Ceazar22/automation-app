@@ -1,0 +1,271 @@
+{
+  "brandName": "Adorb Custom Tees",
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSeconds": 59.941404999999996,
+  "website": "https://adorbcustomtees.com/",
+  "colors": [
+    "#000000",
+    "#ffffff",
+    "#e63946",
+    "#f1faee"
+  ],
+  "finalCta": "Head to adorbcustomtees.com right now and start your order today.",
+  "concept": "A confident UGC-style spokesperson speaks directly to founders and creators who are tired of the slow, complicated custom merch process. The commercial shows how Adorb Custom Tees takes a raw idea and turns it into premium branded apparel fast, with cinematic product visuals, lifestyle shots, and bold benefit overlays reinforcing every spoken claim.",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "sceneNumber": 1,
+      "sceneType": "model",
+      "startTimeSeconds": 0,
+      "endTimeSeconds": 12.052698,
+      "finalDurationSeconds": 12.052698,
+      "plannedDurationSeconds": 8,
+      "spokenScript": "If you have been putting off your custom merch because it feels like too much work, I get it. But what if you could go from raw idea to a polished, print-ready design without the back and forth?",
+      "overlayText": "Your Merch Idea. Made Real",
+      "visualDescription": "Spokesperson sits or stands against a clean, softly lit neutral background. Shallow depth of field. She leans slightly forward in the first second to create an intimate hook. Natural hand gestures. Warm key light from the left, soft fill from the right. She makes direct eye contact with camera. Wardrobe: clean, modern, on-brand casual. Behind her, subtly out of focus, a folded custom tee is visible as a prop.",
+      "cameraDirection": "Medium close-up. Slight push-in zoom starting at 0.5 seconds to create energy. Camera stays stable and clean. Face fills upper two-thirds of frame.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613141940-810nx6/audio/scene-1.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613141940-810nx6/audio/scene-1.mp3",
+        "durationSeconds": 11.052698
+      },
+      "heygen": {
+        "videoUrl": "/generated/project-20260613141940-810nx6/videos/scene-1.remotion.mp4",
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613141940-810nx6/videos/scene-1.mp4",
+        "durationSeconds": 11.04
+      },
+      "broll": {
+        "type": "website",
+        "url": "",
+        "durationSeconds": 0,
+        "elements": [
+          "website mockup",
+          "product card",
+          "benefit icons"
+        ],
+        "motionDirection": "slow zoom with swipe transition",
+        "assetNeeded": ""
+      },
+      "overlay": {
+        "text": "Your Merch Idea. Made Real",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 11.802698,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.25
+      },
+      "heygenVisualDurationSeconds": 4
+    },
+    {
+      "sceneId": "scene-2",
+      "sceneNumber": 2,
+      "sceneType": "visual",
+      "startTimeSeconds": 12.052698,
+      "endTimeSeconds": 21.052698,
+      "finalDurationSeconds": 9,
+      "plannedDurationSeconds": 9,
+      "spokenScript": "",
+      "overlayText": "Fast. Simple. Conversion-Ready",
+      "visualDescription": "the creative process. Shot 1: Close-up of hands sketching a logo concept on paper, warm desk lighting, 2 seconds. Shot 2: Smooth pan across a laptop screen a clean design mockup on the Adorb Custom Tees website, 2 seconds. Shot 3: Overhead flat-lay of a neatly folded custom tee with a branded tag, soft natural light, slow zoom in, 2 seconds. Shot 4: Lifestyle shot of a founder holding up a finished custom tee in front of a bright window, smiling, 3 seconds. All shots feel premium, editorial, and cinematic. No clutter. Clean surfaces. Bold colors that match brand palette.",
+      "cameraDirection": "Series of clean cuts between close-up, overhead, and medium shots. Smooth slow zooms and subtle pans on each clip. No shaky cam. Cinematic color grade: warm highlights, clean shadows.",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "needsBroll": true,
+      "audio": {
+        "localPath": "",
+        "publicUrl": "",
+        "durationSeconds": 0
+      },
+      "heygen": {
+        "videoUrl": "",
+        "localPath": "",
+        "durationSeconds": 0
+      },
+      "broll": {
+        "type": "website",
+        "url": "",
+        "durationSeconds": 9,
+        "elements": [
+          "website mockup",
+          "product card",
+          "benefit icons"
+        ],
+        "motionDirection": "slow zoom with swipe transition",
+        "assetNeeded": ""
+      },
+      "overlay": {
+        "text": "Fast. Simple. Conversion-Ready",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 8.75,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "smooth cut with slight zoom-out on exit",
+        "durationSeconds": 0.25
+      },
+      "heygenVisualDurationSeconds": 0
+    },
+    {
+      "sceneId": "scene-3",
+      "sceneNumber": 3,
+      "sceneType": "model",
+      "startTimeSeconds": 21.052698,
+      "endTimeSeconds": 37.192108,
+      "finalDurationSeconds": 16.139409999999998,
+      "plannedDurationSeconds": 9,
+      "spokenScript": "Adorb Custom Tees makes the whole thing stupid simple. You bring the idea, they handle the design, the printing, and the quality check. You get premium custom apparel that actually looks good and converts. No stress, no guessing, no wasted time.",
+      "overlayText": "You Bring the Idea. They Handle",
+      "visualDescription": "Cut back to spokesperson in the same clean studio setup for visual continuity. She is slightly more animated now, using both hands to emphasize key points. She smiles naturally when saying the word simple. Energy is warm and persuasive. Same shallow depth of field background. Lighting matches scene 1.",
+      "cameraDirection": "Medium shot pulling slightly wider than scene 1 to hand gestures clearly. Subtle slow zoom-in during the final sentence for emphasis. Clean and stable.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613141940-810nx6/audio/scene-3.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613141940-810nx6/audio/scene-3.mp3",
+        "durationSeconds": 15.13941
+      },
+      "heygen": {
+        "videoUrl": "/generated/project-20260613141940-810nx6/videos/scene-3.remotion.mp4",
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613141940-810nx6/videos/scene-3.mp4",
+        "durationSeconds": 15.12
+      },
+      "broll": {
+        "type": "website",
+        "url": "",
+        "durationSeconds": 0,
+        "elements": [
+          "website mockup",
+          "product card",
+          "benefit icons"
+        ],
+        "motionDirection": "slow zoom with swipe transition",
+        "assetNeeded": ""
+      },
+      "overlay": {
+        "text": "You Bring the Idea. They Handle",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 15.889409999999998,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.25
+      },
+      "heygenVisualDurationSeconds": 4
+    },
+    {
+      "sceneId": "scene-4",
+      "sceneNumber": 4,
+      "sceneType": "proof",
+      "startTimeSeconds": 37.192108,
+      "endTimeSeconds": 47.192108,
+      "finalDurationSeconds": 10,
+      "plannedDurationSeconds": 10,
+      "spokenScript": "",
+      "overlayText": "Premium Print Quality",
+      "visualDescription": "Cinematic proof and feature sequence. Shot 1: Extreme close-up of fabric texture on a finished custom tee, slow pull-back to reveal the full print, 2.5 seconds. Overlay text: Premium Print Quality. Shot 2: Side-by-side or sequential lifestyle shots of different custom products, a tee, a hoodie, and a hat, arranged on a clean flat surface, 2.5 seconds. Overlay text: Any Style. Any Brand. Shot 3: Screen recording or animated mockup of the Adorb Custom Tees website order flow, smooth scroll, how easy the process is, 2.5 seconds. Overlay text: Order in Minutes. Shot 4: Satisfied customer or founder holding finished product, smiling, natural light, authentic feel, 2.5 seconds. Overlay text: Loved by Founders and Creators. All overlays are short, bold, white text with a subtle dark drop shadow. Clean cuts between each shot.",
+      "cameraDirection": "Mix of extreme close-up, overhead flat-lay, and medium lifestyle shots. Each clip has a slow cinematic zoom or pan. Clean cuts every 2 to 3 seconds to maintain energy. Color grade matches scene 2.",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "needsBroll": true,
+      "audio": {
+        "localPath": "",
+        "publicUrl": "",
+        "durationSeconds": 0
+      },
+      "heygen": {
+        "videoUrl": "",
+        "localPath": "",
+        "durationSeconds": 0
+      },
+      "broll": {
+        "type": "website",
+        "url": "",
+        "durationSeconds": 10,
+        "elements": [
+          "website mockup",
+          "product card",
+          "benefit icons"
+        ],
+        "motionDirection": "slow zoom with swipe transition",
+        "assetNeeded": ""
+      },
+      "overlay": {
+        "text": "Premium Print Quality",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 9.75,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "smooth cut with slight scale-up on entry",
+        "durationSeconds": 0.25
+      },
+      "heygenVisualDurationSeconds": 0
+    },
+    {
+      "sceneId": "scene-5",
+      "sceneNumber": 5,
+      "sceneType": "cta",
+      "startTimeSeconds": 47.192108,
+      "endTimeSeconds": 59.941404999999996,
+      "finalDurationSeconds": 12.749297,
+      "plannedDurationSeconds": 9,
+      "spokenScript": "So if you are ready to finally get your merch done right, head to adorbcustomtees.com and start your order today. Seriously, it is that easy. Your brand deserves to look this good.",
+      "overlayText": "Start Your Order Today",
+      "visualDescription": "Return to spokesperson in the same studio setup. She holds a finished custom tee up briefly toward the camera, then sets it down and speaks directly into the lens with a warm, urgent, confident energy. Final second: she gives a small natural smile and nod as a closing beat. Same clean background and lighting as scenes 1 and 3. A subtle lower-third animated text bar appears at the bottom the website URL.",
+      "cameraDirection": "Medium close-up. Slight slow push-in zoom during the CTA line for urgency. Hold on her face for the final smile beat. Clean and stable throughout.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613141940-810nx6/audio/scene-5.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613141940-810nx6/audio/scene-5.mp3",
+        "durationSeconds": 11.749297
+      },
+      "heygen": {
+        "videoUrl": "/generated/project-20260613141940-810nx6/videos/scene-5.remotion.mp4",
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613141940-810nx6/videos/scene-5.mp4",
+        "durationSeconds": 11.735
+      },
+      "broll": {
+        "type": "website",
+        "url": "",
+        "durationSeconds": 0,
+        "elements": [
+          "website mockup",
+          "product card",
+          "benefit icons"
+        ],
+        "motionDirection": "slow zoom with swipe transition",
+        "assetNeeded": ""
+      },
+      "overlay": {
+        "text": "Start Your Order Today",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 12.499297,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "fade to brand logo end card",
+        "durationSeconds": 0.25
+      },
+      "heygenVisualDurationSeconds": 3.5
+    }
+  ],
+  "heygenVisualDurationSeconds": 11.5,
+  "heygenVisualRatio": 0.19185402811295466
+}

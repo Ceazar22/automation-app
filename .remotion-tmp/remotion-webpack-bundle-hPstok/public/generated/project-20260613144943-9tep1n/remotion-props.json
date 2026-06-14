@@ -1,0 +1,496 @@
+{
+  "projectId": "project-20260613144943-9tep1n",
+  "durationSeconds": 31.950000000000003,
+  "format": "9:16",
+  "brandName": "Prompt Brand",
+  "website": "",
+  "colors": [
+    "#0f172a",
+    "#f8fafc",
+    "#38bdf8",
+    "#f59e0b"
+  ],
+  "scenes": [
+    {
+      "id": "scene-1",
+      "sceneNumber": 1,
+      "sceneType": "model",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6.65,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6.65,
+      "start": 0,
+      "end": 6.65,
+      "title": "Thumb-stopping hook",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "medium close-up with natural hand movement",
+      "brollType": "website_mockup",
+      "brollElements": [
+        "website mockup",
+        "product card",
+        "benefit icons"
+      ],
+      "motionDirection": "jump cut crop variation with b-roll cutaway",
+      "assetNeeded": "",
+      "speaker": "modelA",
+      "spokenScript": "Here is the fast reason Prompt Brand stands out.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "dialogue": "Here is the fast reason Prompt Brand stands out.",
+      "caption": "Fast, Polished Ads",
+      "overlayText": "Fast, Polished Ads",
+      "productOverlay": "Fast, Polished Ads",
+      "heygenPrompt": "Real-person modelA presenter delivers: Here is the fast reason Prompt Brand stands out.",
+      "background": "soft gradient studio wall",
+      "transition": "spring fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    },
+    {
+      "id": "scene-2",
+      "sceneNumber": 2,
+      "sceneType": "visual",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6,
+      "start": 6.65,
+      "end": 12.65,
+      "title": "Proof point 1",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+      "brollType": "website_mockup",
+      "brollElements": [
+        "website mockup",
+        "product card",
+        "benefit icons"
+      ],
+      "motionDirection": "slow zoom with swipe transition",
+      "assetNeeded": "",
+      "speaker": "modelB",
+      "spokenScript": "",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "dialogue": "",
+      "caption": "Prompt Brand benefit 2",
+      "overlayText": "Prompt Brand benefit 2",
+      "productOverlay": "Prompt Brand benefit 2",
+      "heygenPrompt": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "background": "bright lifestyle workspace",
+      "transition": "slide fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    },
+    {
+      "id": "scene-3",
+      "sceneNumber": 3,
+      "sceneType": "model",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6.65,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6.65,
+      "start": 12.65,
+      "end": 19.3,
+      "title": "Proof point 2",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "medium close-up with natural hand movement",
+      "brollType": "website_mockup",
+      "brollElements": [
+        "website mockup",
+        "product card",
+        "benefit icons"
+      ],
+      "motionDirection": "jump cut crop variation with b-roll cutaway",
+      "assetNeeded": "",
+      "speaker": "modelA",
+      "spokenScript": "You get a clearer offer, stronger proof, and a reason to act now.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "dialogue": "You get a clearer offer, stronger proof, and a reason to act now.",
+      "caption": "Prompt Brand benefit 3",
+      "overlayText": "Prompt Brand benefit 3",
+      "productOverlay": "Prompt Brand benefit 3",
+      "heygenPrompt": "Real-person modelA presenter delivers: You get a clearer offer, stronger proof, and a reason to act now.",
+      "background": "soft gradient studio wall",
+      "transition": "slide fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    },
+    {
+      "id": "scene-4",
+      "sceneNumber": 4,
+      "sceneType": "proof",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6,
+      "start": 19.3,
+      "end": 25.3,
+      "title": "Proof point 3",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+      "brollType": "proof_cards",
+      "brollElements": [
+        "customer proof",
+        "premium print quality",
+        "fast turnaround"
+      ],
+      "motionDirection": "slow zoom with swipe transition",
+      "assetNeeded": "",
+      "speaker": "modelB",
+      "spokenScript": "",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "dialogue": "",
+      "caption": "Prompt Brand benefit 4",
+      "overlayText": "Prompt Brand benefit 4",
+      "productOverlay": "Prompt Brand benefit 4",
+      "heygenPrompt": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "background": "bright lifestyle workspace",
+      "transition": "slide fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    },
+    {
+      "id": "scene-5",
+      "sceneNumber": 5,
+      "sceneType": "cta",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6.65,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6.65,
+      "start": 25.3,
+      "end": 31.950000000000003,
+      "title": "Conversion close",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "medium close-up with natural hand movement",
+      "brollType": "website_mockup",
+      "brollElements": [
+        "website mockup",
+        "product card",
+        "benefit icons"
+      ],
+      "motionDirection": "jump cut crop variation with b-roll cutaway",
+      "assetNeeded": "",
+      "speaker": "modelA",
+      "spokenScript": "Visit the website and see what changes today.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "dialogue": "Visit the website and see what changes today.",
+      "caption": "Prompt Brand benefit 5",
+      "overlayText": "Prompt Brand benefit 5",
+      "productOverlay": "Prompt Brand benefit 5",
+      "heygenPrompt": "Real-person modelA presenter delivers: Visit the website and see what changes today.",
+      "background": "soft gradient studio wall",
+      "transition": "slide fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 6.65,
+      "speaker": "modelA",
+      "text": "Fast, Polished Ads"
+    },
+    {
+      "start": 6.65,
+      "end": 12.65,
+      "speaker": "modelB",
+      "text": "Prompt Brand benefit 2"
+    },
+    {
+      "start": 12.65,
+      "end": 19.3,
+      "speaker": "modelA",
+      "text": "Prompt Brand benefit 3"
+    },
+    {
+      "start": 19.3,
+      "end": 25.3,
+      "speaker": "modelB",
+      "text": "Prompt Brand benefit 4"
+    },
+    {
+      "start": 25.3,
+      "end": 31.950000000000003,
+      "speaker": "modelA",
+      "text": "Prompt Brand benefit 5"
+    }
+  ],
+  "finalCta": "Start today",
+  "concept": "Create a premium UGC commercial for a custom t-shirt printing brand that helps businesses, events, and teams order high-quality branded apparel fast.",
+  "mockMode": true,
+  "renderManifest": {
+    "brandName": "Prompt Brand",
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationSeconds": 31.950000000000003,
+    "heygenVisualDurationSeconds": 0,
+    "heygenVisualRatio": 0,
+    "website": "",
+    "colors": [
+      "#0f172a",
+      "#f8fafc",
+      "#38bdf8",
+      "#f59e0b"
+    ],
+    "finalCta": "Start today",
+    "concept": "Create a premium UGC commercial for a custom t-shirt printing brand that helps businesses, events, and teams order high-quality branded apparel fast.",
+    "scenes": [
+      {
+        "sceneId": "scene-1",
+        "sceneNumber": 1,
+        "sceneType": "model",
+        "startTimeSeconds": 0,
+        "endTimeSeconds": 6.65,
+        "finalDurationSeconds": 6.65,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "Here is the fast reason Prompt Brand stands out.",
+        "overlayText": "Fast, Polished Ads",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "medium close-up with natural hand movement",
+        "needsVoice": true,
+        "needsHeyGen": true,
+        "needsBroll": false,
+        "audio": {
+          "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613144943-9tep1n/audio/scene-1.mp3",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "website",
+          "url": "",
+          "durationSeconds": 6.65,
+          "elements": [
+            "website mockup",
+            "product card",
+            "benefit icons"
+          ],
+          "motionDirection": "jump cut crop variation with b-roll cutaway",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Fast, Polished Ads",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 6.4,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "spring fade",
+          "durationSeconds": 0.25
+        }
+      },
+      {
+        "sceneId": "scene-2",
+        "sceneNumber": 2,
+        "sceneType": "visual",
+        "startTimeSeconds": 6.65,
+        "endTimeSeconds": 12.65,
+        "finalDurationSeconds": 6,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "",
+        "overlayText": "Prompt Brand benefit 2",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+        "needsVoice": false,
+        "needsHeyGen": false,
+        "needsBroll": true,
+        "audio": {
+          "localPath": "",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "website",
+          "url": "",
+          "durationSeconds": 6,
+          "elements": [
+            "website mockup",
+            "product card",
+            "benefit icons"
+          ],
+          "motionDirection": "slow zoom with swipe transition",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Prompt Brand benefit 2",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 5.75,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "slide fade",
+          "durationSeconds": 0.25
+        }
+      },
+      {
+        "sceneId": "scene-3",
+        "sceneNumber": 3,
+        "sceneType": "model",
+        "startTimeSeconds": 12.65,
+        "endTimeSeconds": 19.3,
+        "finalDurationSeconds": 6.65,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "You get a clearer offer, stronger proof, and a reason to act now.",
+        "overlayText": "Prompt Brand benefit 3",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "medium close-up with natural hand movement",
+        "needsVoice": true,
+        "needsHeyGen": true,
+        "needsBroll": false,
+        "audio": {
+          "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613144943-9tep1n/audio/scene-3.mp3",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "website",
+          "url": "",
+          "durationSeconds": 6.65,
+          "elements": [
+            "website mockup",
+            "product card",
+            "benefit icons"
+          ],
+          "motionDirection": "jump cut crop variation with b-roll cutaway",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Prompt Brand benefit 3",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 6.4,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "slide fade",
+          "durationSeconds": 0.25
+        }
+      },
+      {
+        "sceneId": "scene-4",
+        "sceneNumber": 4,
+        "sceneType": "proof",
+        "startTimeSeconds": 19.3,
+        "endTimeSeconds": 25.3,
+        "finalDurationSeconds": 6,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "",
+        "overlayText": "Prompt Brand benefit 4",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+        "needsVoice": false,
+        "needsHeyGen": false,
+        "needsBroll": true,
+        "audio": {
+          "localPath": "",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "placeholder",
+          "url": "",
+          "durationSeconds": 6,
+          "elements": [
+            "customer proof",
+            "premium print quality",
+            "fast turnaround"
+          ],
+          "motionDirection": "slow zoom with swipe transition",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Prompt Brand benefit 4",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 5.75,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "slide fade",
+          "durationSeconds": 0.25
+        }
+      },
+      {
+        "sceneId": "scene-5",
+        "sceneNumber": 5,
+        "sceneType": "cta",
+        "startTimeSeconds": 25.3,
+        "endTimeSeconds": 31.950000000000003,
+        "finalDurationSeconds": 6.65,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "Visit the website and see what changes today.",
+        "overlayText": "Prompt Brand benefit 5",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "medium close-up with natural hand movement",
+        "needsVoice": true,
+        "needsHeyGen": true,
+        "needsBroll": false,
+        "audio": {
+          "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613144943-9tep1n/audio/scene-5.mp3",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "website",
+          "url": "",
+          "durationSeconds": 6.65,
+          "elements": [
+            "website mockup",
+            "product card",
+            "benefit icons"
+          ],
+          "motionDirection": "jump cut crop variation with b-roll cutaway",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Prompt Brand benefit 5",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 6.4,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "slide fade",
+          "durationSeconds": 0.25
+        }
+      }
+    ]
+  }
+}

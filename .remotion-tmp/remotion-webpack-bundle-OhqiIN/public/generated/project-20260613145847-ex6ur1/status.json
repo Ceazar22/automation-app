@@ -1,0 +1,33 @@
+{
+  "projectId": "project-20260613145847-ex6ur1",
+  "status": "done",
+  "currentStep": "Done",
+  "steps": [
+    {
+      "label": "Creating script with Claude",
+      "status": "done"
+    },
+    {
+      "label": "Generating voice with ElevenLabs",
+      "status": "done"
+    },
+    {
+      "label": "Uploading audio",
+      "status": "done"
+    },
+    {
+      "label": "Creating real-person video with HeyGen",
+      "status": "done"
+    },
+    {
+      "label": "Rendering commercial with Remotion",
+      "status": "done"
+    },
+    {
+      "label": "Done",
+      "status": "done"
+    }
+  ],
+  "outputUrl": "/generated/project-20260613145847-ex6ur1/final.mp4",
+  "folderPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613145847-ex6ur1"
+}

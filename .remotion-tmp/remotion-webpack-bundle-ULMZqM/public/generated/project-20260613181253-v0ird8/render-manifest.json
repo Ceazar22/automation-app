@@ -1,0 +1,292 @@
+{
+  "brandName": "Adorb Custom Tees",
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSeconds": 36.823198,
+  "heygenVisualDurationSeconds": 3.5,
+  "heygenVisualRatio": 0.09504877876169257,
+  "website": "https://adorbcustomtees.com/",
+  "colors": [
+    "#000000",
+    "#FFFFFF",
+    "#FF4500"
+  ],
+  "finalCta": "Go to adorbcustomtees.com and start your order today.",
+  "concept": "A fast-paced direct-response UGC ad targeting anyone who needs custom tees fast without the hassle. The ad follows a MODEL to VISUAL to MODEL to VISUAL to MODEL CTA pattern. Hook grabs attention with a relatable pain point, problem shows the frustration of bad custom tee experiences, solution introduces Adorb Custom Tees, proof shows product quality and social proof, and the CTA drives viewers to place an order today.",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "sceneNumber": 1,
+      "sceneType": "hook",
+      "adRole": "attention",
+      "adAngle": "problem_solution",
+      "startTimeSeconds": 0,
+      "endTimeSeconds": 7.941066,
+      "finalDurationSeconds": 7.941066,
+      "plannedDurationSeconds": 3,
+      "heygenVisualDurationSeconds": 0,
+      "spokenScript": "",
+      "overlayText": "Custom Shirts. No Bad Prints",
+      "visualDescription": "Tight close-up crop of modelA speaking directly to camera with high energy and a slightly frustrated-but-knowing expression. Remotion applies a fast punch-in zoom on the first word. Caption animates in with a spring pop. Background is clean and neutral. This is a HeyGen spokesperson clip with Remotion editing layered on top.",
+      "cameraDirection": "Tight talking-head crop, slight zoom-in punch at 0.5 seconds, jump cut at 2 seconds to tighten delivery.",
+      "needsVoice": false,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613181253-v0ird8/audio/scene-5.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613181253-v0ird8/audio/scene-5.mp3",
+        "durationSeconds": 7.291066
+      },
+      "heygen": {
+        "videoUrl": "",
+        "localPath": "",
+        "durationSeconds": 0
+      },
+      "broll": {
+        "type": "model",
+        "url": "",
+        "durationSeconds": 7.941066,
+        "elements": [
+          "tight spokesperson crop",
+          "spring-animated caption",
+          "pattern interrupt expression",
+          "punch-in zoom"
+        ],
+        "motionDirection": "fast punch-in zoom, spring caption entrance, jump cut",
+        "assetNeeded": "HeyGen modelA clip, ElevenLabs VO"
+      },
+      "overlay": {
+        "text": "Custom Shirts. No Bad Prints",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 7.691066,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "punch cut to scene 2",
+        "durationSeconds": 0.25
+      }
+    },
+    {
+      "sceneId": "scene-2",
+      "sceneNumber": 2,
+      "sceneType": "problem",
+      "adRole": "pain",
+      "adAngle": "problem_solution",
+      "startTimeSeconds": 7.941066,
+      "endTimeSeconds": 11.941066,
+      "finalDurationSeconds": 4,
+      "plannedDurationSeconds": 4,
+      "heygenVisualDurationSeconds": 0,
+      "spokenScript": "",
+      "overlayText": "Slow. Overpriced. Looks Cheap",
+      "visualDescription": "Fast b-roll montage of the customer pain points. a frustrated person staring at a laptop with a confusing custom tee ordering website, a low-quality blurry print on a shirt, a shipping notification a long wait time, and an animated problem card with the words Slow, Overpriced, Looks Cheap appearing one by one with a red X icon. Remotion cuts every 1 to 1.5 seconds. Each clip gets a quick swipe or punch transition. No talking head. No HeyGen. Pure visual storytelling.",
+      "cameraDirection": "Fast swipe cuts between b-roll clips. Remotion animates problem card text with staggered fade-up entrances. Red X icons slide in from left.",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "needsBroll": true,
+      "audio": {
+        "localPath": "",
+        "publicUrl": "",
+        "durationSeconds": 0
+      },
+      "heygen": {
+        "videoUrl": "",
+        "localPath": "",
+        "durationSeconds": 0
+      },
+      "broll": {
+        "type": "before_after",
+        "url": "",
+        "durationSeconds": 4,
+        "elements": [
+          "frustrated customer at laptop",
+          "blurry low-quality shirt print close-up",
+          "long shipping wait notification screen",
+          "animated problem card with red X icons",
+          "confusing competitor website mockup"
+        ],
+        "motionDirection": "swipe cuts every 1 to 1.5 seconds, staggered text animation, red X slide-in",
+        "assetNeeded": "b-roll footage or stock clips of frustrated customer, bad print shirt, shipping delay screen, Remotion-animated problem card"
+      },
+      "overlay": {
+        "text": "Slow. Overpriced. Looks Cheap",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 3.75,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "swipe left into scene 3",
+        "durationSeconds": 0.25
+      }
+    },
+    {
+      "sceneId": "scene-3",
+      "sceneNumber": 3,
+      "sceneType": "solution",
+      "adRole": "desire",
+      "adAngle": "problem_solution",
+      "startTimeSeconds": 11.941066,
+      "endTimeSeconds": 19.882132,
+      "finalDurationSeconds": 7.941066,
+      "plannedDurationSeconds": 7,
+      "heygenVisualDurationSeconds": 0,
+      "spokenScript": "",
+      "overlayText": "Adorb Custom Tees. Easy Orders",
+      "visualDescription": "Cut back to modelA in a slightly wider crop, holding up or gesturing toward a clean custom tee. Remotion applies a subtle punch-in crop change mid-clip to keep energy high. At the 2-second mark, Remotion cuts to a quick 1-second product close-up of a sharp, vibrant custom tee print, then cuts back to modelA. Caption animates in with a spring slide-up. This HeyGen clip should feel natural and conversational, not scripted or stiff.",
+      "cameraDirection": "Wider crop than scene 1, punch-in crop change at 2 seconds, brief product cutaway at 2 seconds, return to modelA. Remotion handles the cutaway edit.",
+      "needsVoice": false,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613181253-v0ird8/audio/scene-5.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613181253-v0ird8/audio/scene-5.mp3",
+        "durationSeconds": 7.291066
+      },
+      "heygen": {
+        "videoUrl": "",
+        "localPath": "",
+        "durationSeconds": 0
+      },
+      "broll": {
+        "type": "product",
+        "url": "",
+        "durationSeconds": 7.941066,
+        "elements": [
+          "modelA holding custom tee",
+          "close-up vibrant print detail",
+          "Adorb website homepage flash",
+          "spring caption animation"
+        ],
+        "motionDirection": "punch-in crop change, 1-second product cutaway, spring caption slide-up",
+        "assetNeeded": "HeyGen modelA clip, ElevenLabs VO, product close-up of custom tee"
+      },
+      "overlay": {
+        "text": "Adorb Custom Tees. Easy Orders",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 7.691066,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "jump cut to scene 4",
+        "durationSeconds": 0.25
+      }
+    },
+    {
+      "sceneId": "scene-4",
+      "sceneNumber": 4,
+      "sceneType": "proof",
+      "adRole": "proof",
+      "adAngle": "problem_solution",
+      "startTimeSeconds": 19.882132,
+      "endTimeSeconds": 28.882132,
+      "finalDurationSeconds": 9,
+      "plannedDurationSeconds": 9,
+      "heygenVisualDurationSeconds": 0,
+      "spokenScript": "",
+      "overlayText": "Fast Turnaround. Premium Quality",
+      "visualDescription": "Fast visual proof montage assembled entirely in Remotion. Sequence: 1. Website scroll mockup of adorbcustomtees.com the easy ordering interface, 2 seconds. 2. Product close-up of a sharp full-color custom tee print, 1.5 seconds. 3. Animated feature card 1: Fast Turnaround with a checkmark icon, 1 second. 4. Animated feature card 2: Premium Print Quality with a checkmark icon, 1 second. 5. Animated feature card 3: Easy Online Ordering with a checkmark icon, 1 second. 6. Customer review card a 5-star rating and a short quote like Shirts came out perfect and arrived so fast, 1.5 seconds. All cards animate in with spring slide-up. Background is clean white or brand color. Cut every 1 to 1.5 seconds throughout.",
+      "cameraDirection": "No talking head. Remotion assembles all visuals. Website scroll uses smooth auto-scroll animation. Feature cards use staggered spring entrance. Review card fades up with a star rating animation.",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "needsBroll": true,
+      "audio": {
+        "localPath": "",
+        "publicUrl": "",
+        "durationSeconds": 0
+      },
+      "heygen": {
+        "videoUrl": "",
+        "localPath": "",
+        "durationSeconds": 0
+      },
+      "broll": {
+        "type": "feature_cards",
+        "url": "",
+        "durationSeconds": 9,
+        "elements": [
+          "adorbcustomtees.com website scroll mockup",
+          "product close-up vibrant print",
+          "feature card: Fast Turnaround with checkmark",
+          "feature card: Premium Print Quality with checkmark",
+          "feature card: Easy Online Ordering with checkmark",
+          "5-star customer review card",
+          "spring-animated card entrances"
+        ],
+        "motionDirection": "website auto-scroll, spring card entrances, staggered text reveal, star rating pop animation",
+        "assetNeeded": "adorbcustomtees.com website screen recording or mockup, product photos, Remotion-animated feature cards, customer review card"
+      },
+      "overlay": {
+        "text": "Fast Turnaround. Premium Quality",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 8.75,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "slide wipe into scene 5",
+        "durationSeconds": 0.25
+      }
+    },
+    {
+      "sceneId": "scene-5",
+      "sceneNumber": 5,
+      "sceneType": "cta",
+      "adRole": "action",
+      "adAngle": "problem_solution",
+      "startTimeSeconds": 28.882132,
+      "endTimeSeconds": 36.823198,
+      "finalDurationSeconds": 7.941066,
+      "plannedDurationSeconds": 7,
+      "heygenVisualDurationSeconds": 3.5,
+      "spokenScript": "Go to adorbcustomtees.com and start your order today. Seriously, it's so easy. Your custom tees are waiting.",
+      "overlayText": "Order Now. adorbcustomtees.com",
+      "visualDescription": "modelA returns to camera for the final CTA, tight crop, direct eye contact, high energy and urgency. Remotion adds a punch-in zoom on the word today. At the end of the spoken line, Remotion cuts to a full Remotion-built CTA end card: clean background in brand colors, Adorb Custom Tees logo centered, main headline Custom Tees Made Easy, CTA button graphic Order Now in bold, website URL adorbcustomtees.com in large readable text, and a subtle animated border or glow effect. The end card holds for 2 to 3 seconds. No fade to black.",
+      "cameraDirection": "Tight crop on modelA, punch-in zoom on the word today, jump cut to Remotion CTA end card. End card uses spring pop entrance for button and slide-up for URL text.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "needsBroll": false,
+      "audio": {
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613181253-v0ird8/audio/scene-5.mp3",
+        "publicUrl": "https://tags-sampling-sources-science.trycloudflare.com/generated/project-20260613181253-v0ird8/audio/scene-5.mp3",
+        "durationSeconds": 7.291066
+      },
+      "heygen": {
+        "videoUrl": "/generated/project-20260613181253-v0ird8/videos/scene-5.remotion.mp4",
+        "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613181253-v0ird8/videos/scene-5.mp4",
+        "durationSeconds": 7.28
+      },
+      "broll": {
+        "type": "end_card",
+        "url": "",
+        "durationSeconds": 4.441066,
+        "elements": [
+          "tight modelA CTA delivery",
+          "punch-in zoom on key word",
+          "Remotion CTA end card",
+          "Adorb Custom Tees logo",
+          "Order Now button graphic",
+          "adorbcustomtees.com URL text",
+          "animated border or glow effect"
+        ],
+        "motionDirection": "punch-in zoom, spring pop CTA button, slide-up URL text, end card spring entrance",
+        "assetNeeded": "HeyGen modelA clip, ElevenLabs VO, Remotion CTA end card with logo, button graphic, and URL"
+      },
+      "overlay": {
+        "text": "Order Now. adorbcustomtees.com",
+        "startAtSeconds": 0.4,
+        "endAtSeconds": 7.691066,
+        "position": "bottom",
+        "animation": "fade-up"
+      },
+      "transition": {
+        "type": "hard cut to CTA end card, hold 2 to 3 seconds, no fade to black",
+        "durationSeconds": 0.25
+      }
+    }
+  ]
+}

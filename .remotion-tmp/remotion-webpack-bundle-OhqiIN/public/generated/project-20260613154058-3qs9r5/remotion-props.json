@@ -1,0 +1,516 @@
+{
+  "projectId": "project-20260613154058-3qs9r5",
+  "durationSeconds": 31.950000000000003,
+  "format": "9:16",
+  "brandName": "Prompt Brand",
+  "website": "",
+  "colors": [
+    "#0f172a",
+    "#f8fafc",
+    "#38bdf8",
+    "#f59e0b"
+  ],
+  "scenes": [
+    {
+      "id": "scene-1",
+      "sceneNumber": 1,
+      "sceneType": "hook",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6.65,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6.65,
+      "start": 0,
+      "end": 6.65,
+      "title": "Thumb-stopping hook",
+      "adRole": "attention",
+      "adAngle": "problem_solution",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+      "brollType": "website_mockup",
+      "brollElements": [
+        "website mockup",
+        "product card",
+        "benefit icons"
+      ],
+      "motionDirection": "slow zoom with swipe transition",
+      "assetNeeded": "",
+      "speaker": "modelA",
+      "spokenScript": "",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "dialogue": "",
+      "caption": "Stop Wasting Time",
+      "overlayText": "Stop Wasting Time",
+      "productOverlay": "Stop Wasting Time",
+      "heygenPrompt": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "background": "soft gradient studio wall",
+      "transition": "spring fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    },
+    {
+      "id": "scene-2",
+      "sceneNumber": 2,
+      "sceneType": "problem",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6,
+      "start": 6.65,
+      "end": 12.65,
+      "title": "Proof point 1",
+      "adRole": "pain",
+      "adAngle": "problem_solution",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+      "brollType": "website_mockup",
+      "brollElements": [
+        "website mockup",
+        "product card",
+        "benefit icons"
+      ],
+      "motionDirection": "slow zoom with swipe transition",
+      "assetNeeded": "",
+      "speaker": "modelB",
+      "spokenScript": "",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "dialogue": "",
+      "caption": "The Real Problem",
+      "overlayText": "The Real Problem",
+      "productOverlay": "The Real Problem",
+      "heygenPrompt": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "background": "bright lifestyle workspace",
+      "transition": "slide fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    },
+    {
+      "id": "scene-3",
+      "sceneNumber": 3,
+      "sceneType": "solution",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6.65,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6.65,
+      "start": 12.65,
+      "end": 19.3,
+      "title": "Proof point 2",
+      "adRole": "desire",
+      "adAngle": "problem_solution",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+      "brollType": "website_mockup",
+      "brollElements": [
+        "website mockup",
+        "product card",
+        "benefit icons"
+      ],
+      "motionDirection": "slow zoom with swipe transition",
+      "assetNeeded": "",
+      "speaker": "modelA",
+      "spokenScript": "",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "dialogue": "",
+      "caption": "Here Is The Fix",
+      "overlayText": "Here Is The Fix",
+      "productOverlay": "Here Is The Fix",
+      "heygenPrompt": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "background": "soft gradient studio wall",
+      "transition": "slide fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    },
+    {
+      "id": "scene-4",
+      "sceneNumber": 4,
+      "sceneType": "proof",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6,
+      "start": 19.3,
+      "end": 25.3,
+      "title": "Proof point 3",
+      "adRole": "proof",
+      "adAngle": "problem_solution",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+      "brollType": "proof_cards",
+      "brollElements": [
+        "customer proof",
+        "premium print quality",
+        "fast turnaround"
+      ],
+      "motionDirection": "slow zoom with swipe transition",
+      "assetNeeded": "",
+      "speaker": "modelB",
+      "spokenScript": "",
+      "needsVoice": false,
+      "needsHeyGen": false,
+      "dialogue": "",
+      "caption": "Proof It Works",
+      "overlayText": "Proof It Works",
+      "productOverlay": "Proof It Works",
+      "heygenPrompt": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "background": "bright lifestyle workspace",
+      "transition": "slide fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    },
+    {
+      "id": "scene-5",
+      "sceneNumber": 5,
+      "sceneType": "cta",
+      "plannedDurationSeconds": 6,
+      "durationSeconds": 6.65,
+      "actualAudioDurationSeconds": 0,
+      "actualVideoDurationSeconds": 0,
+      "finalDurationSeconds": 6.65,
+      "start": 25.3,
+      "end": 31.950000000000003,
+      "title": "Conversion close",
+      "adRole": "action",
+      "adAngle": "problem_solution",
+      "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+      "cameraDirection": "medium close-up with natural hand movement",
+      "brollType": "website_mockup",
+      "brollElements": [
+        "website mockup",
+        "product card",
+        "benefit icons"
+      ],
+      "motionDirection": "jump cut crop variation with b-roll cutaway",
+      "assetNeeded": "",
+      "speaker": "modelA",
+      "spokenScript": "Go to the website and start today.",
+      "needsVoice": true,
+      "needsHeyGen": true,
+      "dialogue": "Go to the website and start today.",
+      "caption": "Start Today",
+      "overlayText": "Start Today",
+      "productOverlay": "Start Today",
+      "heygenPrompt": "Real-person modelA presenter delivers: Go to the website and start today.",
+      "background": "soft gradient studio wall",
+      "transition": "slide fade",
+      "mood": "premium, energetic, clean, trustworthy"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 6.65,
+      "speaker": "modelA",
+      "text": "Stop Wasting Time"
+    },
+    {
+      "start": 6.65,
+      "end": 12.65,
+      "speaker": "modelB",
+      "text": "The Real Problem"
+    },
+    {
+      "start": 12.65,
+      "end": 19.3,
+      "speaker": "modelA",
+      "text": "Here Is The Fix"
+    },
+    {
+      "start": 19.3,
+      "end": 25.3,
+      "speaker": "modelB",
+      "text": "Proof It Works"
+    },
+    {
+      "start": 25.3,
+      "end": 31.950000000000003,
+      "speaker": "modelA",
+      "text": "Start Today"
+    }
+  ],
+  "finalCta": "Start today",
+  "concept": "Create a high-converting UGC ad for a custom t-shirt printing brand that helps businesses, events, and teams order high-quality branded apparel fast.",
+  "mockMode": true,
+  "renderManifest": {
+    "brandName": "Prompt Brand",
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationSeconds": 31.950000000000003,
+    "heygenVisualDurationSeconds": 0,
+    "heygenVisualRatio": 0,
+    "website": "",
+    "colors": [
+      "#0f172a",
+      "#f8fafc",
+      "#38bdf8",
+      "#f59e0b"
+    ],
+    "finalCta": "Start today",
+    "concept": "Create a high-converting UGC ad for a custom t-shirt printing brand that helps businesses, events, and teams order high-quality branded apparel fast.",
+    "scenes": [
+      {
+        "sceneId": "scene-1",
+        "sceneNumber": 1,
+        "sceneType": "hook",
+        "adRole": "attention",
+        "adAngle": "problem_solution",
+        "startTimeSeconds": 0,
+        "endTimeSeconds": 6.65,
+        "finalDurationSeconds": 6.65,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "",
+        "overlayText": "Stop Wasting Time",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+        "needsVoice": false,
+        "needsHeyGen": true,
+        "needsBroll": false,
+        "audio": {
+          "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613154058-3qs9r5/audio/scene-1.mp3",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "website",
+          "url": "",
+          "durationSeconds": 6.65,
+          "elements": [
+            "website mockup",
+            "product card",
+            "benefit icons"
+          ],
+          "motionDirection": "slow zoom with swipe transition",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Stop Wasting Time",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 6.4,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "spring fade",
+          "durationSeconds": 0.25
+        }
+      },
+      {
+        "sceneId": "scene-2",
+        "sceneNumber": 2,
+        "sceneType": "problem",
+        "adRole": "pain",
+        "adAngle": "problem_solution",
+        "startTimeSeconds": 6.65,
+        "endTimeSeconds": 12.65,
+        "finalDurationSeconds": 6,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "",
+        "overlayText": "The Real Problem",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+        "needsVoice": false,
+        "needsHeyGen": false,
+        "needsBroll": true,
+        "audio": {
+          "localPath": "",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "website",
+          "url": "",
+          "durationSeconds": 6,
+          "elements": [
+            "website mockup",
+            "product card",
+            "benefit icons"
+          ],
+          "motionDirection": "slow zoom with swipe transition",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "The Real Problem",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 5.75,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "slide fade",
+          "durationSeconds": 0.25
+        }
+      },
+      {
+        "sceneId": "scene-3",
+        "sceneNumber": 3,
+        "sceneType": "solution",
+        "adRole": "desire",
+        "adAngle": "problem_solution",
+        "startTimeSeconds": 12.65,
+        "endTimeSeconds": 19.3,
+        "finalDurationSeconds": 6.65,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "",
+        "overlayText": "Here Is The Fix",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+        "needsVoice": false,
+        "needsHeyGen": true,
+        "needsBroll": false,
+        "audio": {
+          "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613154058-3qs9r5/audio/scene-3.mp3",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "website",
+          "url": "",
+          "durationSeconds": 6.65,
+          "elements": [
+            "website mockup",
+            "product card",
+            "benefit icons"
+          ],
+          "motionDirection": "slow zoom with swipe transition",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Here Is The Fix",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 6.4,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "slide fade",
+          "durationSeconds": 0.25
+        }
+      },
+      {
+        "sceneId": "scene-4",
+        "sceneNumber": 4,
+        "sceneType": "proof",
+        "adRole": "proof",
+        "adAngle": "problem_solution",
+        "startTimeSeconds": 19.3,
+        "endTimeSeconds": 25.3,
+        "finalDurationSeconds": 6,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "",
+        "overlayText": "Proof It Works",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "smooth product close-ups and lifestyle cutaways",
+        "needsVoice": false,
+        "needsHeyGen": false,
+        "needsBroll": true,
+        "audio": {
+          "localPath": "",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "placeholder",
+          "url": "",
+          "durationSeconds": 6,
+          "elements": [
+            "customer proof",
+            "premium print quality",
+            "fast turnaround"
+          ],
+          "motionDirection": "slow zoom with swipe transition",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Proof It Works",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 5.75,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "slide fade",
+          "durationSeconds": 0.25
+        }
+      },
+      {
+        "sceneId": "scene-5",
+        "sceneNumber": 5,
+        "sceneType": "cta",
+        "adRole": "action",
+        "adAngle": "problem_solution",
+        "startTimeSeconds": 25.3,
+        "endTimeSeconds": 31.950000000000003,
+        "finalDurationSeconds": 6.65,
+        "plannedDurationSeconds": 6,
+        "heygenVisualDurationSeconds": 0,
+        "spokenScript": "Go to the website and start today.",
+        "overlayText": "Start Today",
+        "visualDescription": "UGC commercial scene with a real-person presenter, crisp product overlay, and clean studio lighting.",
+        "cameraDirection": "medium close-up with natural hand movement",
+        "needsVoice": true,
+        "needsHeyGen": true,
+        "needsBroll": false,
+        "audio": {
+          "localPath": "/home/bryan/Documents/Nir app Project/public/generated/project-20260613154058-3qs9r5/audio/scene-5.mp3",
+          "publicUrl": "",
+          "durationSeconds": 0
+        },
+        "heygen": {
+          "videoUrl": "",
+          "localPath": "",
+          "durationSeconds": 0
+        },
+        "broll": {
+          "type": "website",
+          "url": "",
+          "durationSeconds": 6.65,
+          "elements": [
+            "website mockup",
+            "product card",
+            "benefit icons"
+          ],
+          "motionDirection": "jump cut crop variation with b-roll cutaway",
+          "assetNeeded": ""
+        },
+        "overlay": {
+          "text": "Start Today",
+          "startAtSeconds": 0.4,
+          "endAtSeconds": 6.4,
+          "position": "bottom",
+          "animation": "fade-up"
+        },
+        "transition": {
+          "type": "slide fade",
+          "durationSeconds": 0.25
+        }
+      }
+    ]
+  }
+}
